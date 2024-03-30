@@ -43,12 +43,12 @@ wsl --setdefault Ubuntu
 - Sluit Docker Desktop, zoek voor Ubuntu en start dit in administrator (image 2)
 - Maak een projects folder en ga hierin (Je kan pasten in de Ubuntu terminal met right-click):
 -volgende code in de terminal:
-mkdir projects
-cd projects
+`mkdir projects
+cd projects`
 Download Lando:
-wget https://github.com/lando/lando/releases/download/v3.20.4/lando-x64-v3.20.4.deb
+`wget https://github.com/lando/lando/releases/download/v3.20.4/lando-x64-v3.20.4.deb`
 Installeer Lando (je moet je vooraf aangemaakte wachtwoord invoeren):
-sudo dpkg -i --ignore-depends=docker-ce lando-x64-v3.20.4.deb
+`sudo dpkg -i --ignore-depends=docker-ce lando-x64-v3.20.4.deb`
 
 Maak je Drupal folder aan:
 `mkdir my-first-drupal9-app \
@@ -60,13 +60,13 @@ Maak je Drupal folder aan:
 --name CV-APP`
 
 - Installeer de Drupal codebase:
-lando composer create-project drupal/recommended-project:9.x tmp && cp -r tmp/. . && rm -rf tmp
+`lando composer create-project drupal/recommended-project:9.x tmp && cp -r tmp/. . && rm -rf tmp
 Start Lando:
 lando start
 Installeer Drush:
 lando composer require drush/drush
 Installeer Drupal:
-lando drush site:install --db-url=mysql://drupal9:drupal9@database/drupal9 -y
+lando drush site:install --db-url=mysql://drupal9:drupal9@database/drupal9 -y`
 
 ### Bron voor hulp
 [Drupal website](https://www.drupal.org/documentation/customization/tutorials)
