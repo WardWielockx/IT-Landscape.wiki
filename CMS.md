@@ -72,3 +72,19 @@ lando drush site:install --db-url=mysql://drupal9:drupal9@database/drupal9 -y`
 [Drupal website](https://www.drupal.org/documentation/customization/tutorials)
 
 # Jouw cv pagina:
+
+Ik heb aan de hand van blocks de verschillende rubrieken van mijn cv gemaakt. 
+Ik heb gekozen om mijn algemene informatie, mijn opleidingen en mijn werkervaring te tonen. 
+
+Hieronder het overzicht van alle blocks:
+Je kan de volgorde van de blocks hier bepalen, zodat de volgorde logisch is.
+![Overzicht BLocks](https://github.com/WardWielockx/IT-Landscape/assets/148940260/b5913c47-8546-4515-88c0-b9069ee1398f)
+
+Hieronder het template voor de creatie van een block (ingevuld):
+
+![TemplateBlocks](https://github.com/WardWielockx/IT-Landscape/assets/148940260/610c19fa-555c-4ab5-a8a8-0d3663ac5bde)
+
+Hieronder het resultaat:
+![Resultaat(1)](https://github.com/WardWielockx/IT-Landscape/assets/148940260/1f6e6083-c168-4f09-9417-37cd6176b812)
+![Resultaat(2)](https://github.com/WardWielockx/IT-Landscape/assets/148940260/d2e4094a-4cd7-4ba8-80b0-26326c1008fe)
+![Resultaat(3)](https://github.com/WardWielockx/IT-Landscape/assets/148940260/dd9a25e6-9b9d-4199-abda-b95d70c81765)
