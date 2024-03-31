@@ -12,9 +12,8 @@ In VSCode, onder connecties, zie je dat je verbonden bent met de db. Nu kan je m
 ![Commando's](https://github.com/WardWielockx/IT-Landscape/assets/148940260/ef202c08-47ad-4f60-ae3d-bed110704c20)
 4. Docker Compose
 op deze manier kan je meerdere containers gebruiken. Je kan al je configuraties in 1 file zetten. Dit bevat alles wat we in de docker run command staken. 
-
+![yml](https://github.com/WardWielockx/IT-Landscape/assets/148940260/1af0e19f-d5b4-4a2f-b0f1-a0d9c2ca01ca)
 Dit zit allemaal in een docker-compose.yml file. 
-![Commando's](https://github.com/WardWielockx/IT-Landscape/assets/148940260/8c853de9-f7e7-44e4-bd13-d3b4b80bd215)
 
 Het laatste dat nodig is is volgende commando's:
 `cd jouwFile`
