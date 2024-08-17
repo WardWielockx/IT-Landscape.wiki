@@ -1,13 +1,12 @@
 # Inleiding tot Docker:
 
-Docker Desktop is een tool waarmee ontwikkelaars toepassingen kunnen bouwen, verpakken en implementeren met behulp van containers. Het biedt een handige manier om containerized omgevingen rechtstreeks op je desktop of laptop te maken en te beheren. Met Docker Desktop kun je toepassingen ontwikkelen in geïsoleerde omgevingen zonder je zorgen te hoeven maken over compatibiliteitsproblemen met je lokale machine. Het ondersteunt zowel Windows als macOS besturingssystemen. Docker Desktop bevat Docker Engine, Docker CLI, Docker Compose en Docker App en biedt een uitgebreide reeks tools voor containergerelateerde taken. Het vereenvoudigt het proces van het opzetten en configureren van containerized ontwikkelomgevingen, waardoor ontwikkelaars zich meer kunnen concentreren op coderen en minder op omgevingsinstellingen. Docker Desktop maakt gebruik van virtualisatietechnologie om containers efficiënt op je systeem uit te voeren. Het biedt naadloze integratie met populaire ontwikkeltools en IDE's, waardoor de productiviteit van ontwikkelaars wordt verbeterd. Docker Desktop bevat ook functies zoals Kubernetes-integratie voor de orchestratie van containerized toepassingen. Over het algemeen is Docker Desktop een waardevolle tool om de ontwikkelworkflow te stroomlijnen en de beste praktijken in containerized applicatieontwikkeling te bevorderen.
+Docker Desktop is een tool om toepassingen te maken, verpakken en implementeren door middel van containers. De desktop maakt het beheren van deze projecten in de containers zeer eenvoudig. Omdat het een platform is deze containers host, is Docker een 'platform as a service'. Deze service is gratis, maar men kan als gebruiker ook verdiepen met verschillende abonnementen. Het maakt het mogelijk om deze projecten te ontwikkelen op jouw toestel zonder zorgen te maken over nodige hardware, configuratieproblemen of compatibiliteitsproblemen. Op deze manier is de configuratie en opzet van een project vereenvoudigd en kan de developer zich meer focussen op het coderen. Docker werd in 2013 uitgebracht door Docker Inc. met Scott Johnston als CEO.  
 
 ## Containers 
-Geïsoleerde ruimtes waarin applicaties runnen, het kunnen ook bibliotheken, databases enz. zijn.
-
+Zoals hierboven gezegd worden projecten in 'containers' opgeslagen. Hierbij worden alle instellingen, veiligheid, configuratie, software, bibliotheken, dependencies... in opgeslagen in een geïsoleerde ruimte. 
 ## Images
 Een read-only bestand gemaakt bij een docker file of gedowload van Docker Hub
-Het is een pakket met alle nodige code, bibliotheken... om een applicatie te doen draaien in een container. 
+Het is een pakket met alle nodige code, bibliotheken... om een applicatie te doen draaien in een container. Een Docker Image is een zeer lightweight bestand met alle nodige configuratie van het project. 'Leightweight' is hier echt het sleutelwoord.
 
 ## Dockerfile
 een tekstbestand waarin de stappen worden beschreven die docker moet uitvoeren voor het maken van een image.
