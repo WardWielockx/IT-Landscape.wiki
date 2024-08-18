@@ -26,7 +26,14 @@ Dit is een belangrijk concept. Drupal voorziet zelf een 'basis' pakket aan funct
 ### * Themes
 Wanneer je website voorzien is van features, ziet hij er op vlak van styling nog steeds hetzelfde uit. Net zoals de modules kan je een theme downloaden gemaakt door een andere ontwikkelaar. Als je nog specifiekere aanpassingen wil maken - want soms kan een stylingkeuze in de theme ervoor zorgen dat een block niet of slecht in beeld komt, of is er gewoon iets wat je nog net iets anders wil - kan je zelf in de code duiken en de aanpassingen maken. De website is geschreven met PHP. 
 
-### Tien bekende websites gemaakt met Drupal
+### Voor- en nadelen
+Drupal is open-source. Dit brengt op zich al verschillende voor- en nadelen met zich mee. Zo is er een enorme community gebouwd door vrijwilligers en ontwikkelaars van modules, maar dit betekent ook dat alle informatie niet altijd even relevant of waardevol is. Hiernaast is er ook geen garantie dat er voor een bug in een module altijd een oplossing is, of zal komen. Dit komt omdat veel modules niet altijd onderhouden worden of out dated zijn. 
+
+Als tweede heeft Drupal een zeer steile leercurve wanneer men in de code duikt. Dit heeft te maken met de manier waarop Drupal zelf in elkaar zit. Heel veel moeilijkheden zijn eigen aan Drupal. Als voorbeeld: wanneer je een eigen custom form pagina wil maken, zijn er specifieke manier voorzien om de velden af te handelen en de data in de velden die ingediend dienen te worden in te lezen en op te vragen. Omdat programmeurs best dependency injection toepassen en dus een servicelaag toevoegen voor de module, is het belangrijk om het verschil te kennen tussen een configuratieform (een form enkel toegankelijk voor de admin) en een openbare form voor elke gebruiker. Bij het eerste moet je gebruik maken van een specifieke werkwijze om de service laag toe te voegen. Dit is een enorm specifiek probleem, maar dat is nu ook net mijn punt: Drupal kent zeer veel moeilijkheden die enkel bij Drupal van toepassing zijn, en dan heb ik het nog niet over theming gehad. De werking van theming leg ik hieronder uit. 
+
+Een derde punt is dat Drupal, zoals andere CMS'en, steeds updateten, waardoor het na elke grote update aanvoelt alsof je steeds moet bijleren om mee te zijn. Ja, de IT wereld is nu eenmaal een wereld die beweegt en waar je steeds in moet bijleren, maar vaak voelt het bij Drupal alsof er bij elke nieuwe versie ook wat kennis 'verloren' gaat omdat je nu veel opnieuw moet leren.
+
+### Vijf bekende websites gemaakt met Drupal
 
 NASA, Entertainment Tonight, Emmy Awards, The Austrailian Government, Tesla.
 
@@ -87,4 +94,41 @@ Hieronder het template voor de creatie van een block (ingevuld):
 Hieronder het resultaat:
 ![Resultaat(1)](https://github.com/WardWielockx/IT-Landscape/assets/148940260/1f6e6083-c168-4f09-9417-37cd6176b812)
 ![Resultaat(2)](https://github.com/WardWielockx/IT-Landscape/assets/148940260/d2e4094a-4cd7-4ba8-80b0-26326c1008fe)
-![Resultaat(3)](https://github.com/WardWielockx/IT-Landscape/assets/148940260/dd9a25e6-9b9d-4199-abda-b95d70c81765)
+![Resultaat(3)](https://github.com/WardWielockx/
+![download](https://github.com/user-attachments/assets/2b0c9473-b353-43dc-b98d-ec28f2f7897e)
+IT-Landscape/assets/148940260/dd9a25e6-9b9d-4199-abda-b95d70c81765)
+
+# Custom theming en custom styling
+
+Voor de theming werkt Drupal ook op een eigen manier. Hieronder leg ik uit hoe alles werkt, beginnend bij theming. 
+
+## Theming
+### Twig
+In Drupal wordt de layout beschreven in .twig files. Hierin worden alle divs, containers, regio's... benoemd en aangesproken. Om te weten welke benaming elk element krijgt, kan men dit element opzoeken door de webpagina te inspecteren. Hieronder is een voorbeeld van hoe dit eruit ziet.
+![download](https://github.com/user-attachments/assets/2b0c9473-b353-43dc-b98d-ec28f2f7897e)
+IT-Landscape/assets/148940260/dd9a25e6-9b9d-4199-abda-b95d70c81765)
+
+De .twig file waar dit element naar luistert, staat in in de regel die begint met BEGIN OUTPUT, in de comments. 
+
+Hieronder staat een afbeelding van hoe een twig file eruit kan zien.
+<img width="450" alt="Scherm_afbeelding 2024-05-31 om 16 02 08" src="https://github.com/user-attachments/assets/b615b7e5-6b11-4488-864e-a295a652dcea">
+
+### Files
+Vooraleer je kan beginnen met stylen heb je een aantal files nodig om je theme the configureren. 
+
+####De info.yml file
+`name: cv
+type: theme 
+description: 'theme for cv'
+core_version_requirement: ^9 || ^10
+base theme: stable9
+package: custom
+
+regions:
+	header: header
+	content: Main content
+	footer: Footer
+	
+libraries:
+	- cv/global-styling`
+
