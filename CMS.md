@@ -117,4 +117,42 @@ Hieronder staat een afbeelding van hoe een twig file eruit kan zien.
 Vooraleer je kan beginnen met stylen heb je een aantal files nodig om je theme the configureren. 
 
 De info.yml file
+
 ![Schermafbeelding 2024-08-18 212516](https://github.com/user-attachments/assets/1aa452be-a6a1-4d06-92eb-f9ce458dfee5)
+
+Van boven naar onder:
+- de naam van je theme
+- type bestand, uiteraard een theme, zodat het ook als een theme wordt erkend. 
+- beschrijving van de theme
+- de versie van drupal die op zijn minst nodig is
+- het thema waarop de jouwe gebaseerd is, het is belangrijk om te weten dat elk custom thema dat je maakt een override is van een bestaand thema. Wanneer je een volledig eigen theme wil maken van scratch, heeft Drupal een blanco thema voorzien genaamd stable9
+- package, de package waarin je theme zich bevindt
+- de regio's van je thema 
+- libraries, waar al je css in terug te vinden is
+
+.libraries.yml file
+
+![Schermafbeelding 2024-08-18 212948](https://github.com/user-attachments/assets/6401c376-23e6-4b3f-8af8-19da933a6819)
+
+Hierin staan alle libraries die jouw theme gebruikt in beschreven. Beide javascript als css. Alle tabs in de file zijn van crusiaal belang om de file te laten werken en alle definiëringen te laten kloppen.
+
+### Styling
+Nu alle files juist staan en beschreven zijn, kan je beginnen met de styling. Het belangrijke is dat je nu de juiste klassenamen en filenames gebruikt zodat de elementen herkent worden door Drupal. Gelukkig zijn deze filenames zelf gegeven door Drupal in de debugging van je website. In de twig debugging die ik hierboven heb laten zien, staan ook enkele 'filename suggestions'. Dit zijn .twig-filenames die je kan gebruiken om dit element in aan te spreken. Je kan nu dit element in die file een classname geven en in een css, of scss, file de styling doen onder die classname.
+
+
+## Custom module
+info.yml file
+
+![Schermafbeelding 2024-08-18 213143](https://github.com/user-attachments/assets/78819f62-8cd9-4c49-b885-4f62b23be454)
+
+Opnieuw is het nodig om de algemene informatie van je module te definiëren in een bestand. Het principe blijft hetzelde, je geeft een naam, het type, package naam en de nodige versies.
+
+service.yml file
+
+![Schermafbeelding 2024-08-18 213716](https://github.com/user-attachments/assets/0bb25b65-8d20-4307-901c-593142246b3f)
+
+Indien je module gebruik maakt van een (zelfgemaakte) service, moet deze ook geconfigureerd worden. De locatie naar je service wordt hierin gegeven.
+
+## Theming en module inladen
+
+Zodra je info.yml files juist zijn geconfigureerd, kan je beide al inladen in je Drupal project. Zo kan je alle aanpassingen meteen uittesten. De theming en modules inladen kan eenvoudig met je admin toolbar.
