@@ -157,3 +157,8 @@ Indien je module gebruik maakt van een (zelfgemaakte) service, moet deze ook gec
 ## Theming en module inladen
 
 Zodra je info.yml files juist zijn geconfigureerd, kan je beide al inladen in je Drupal project. Zo kan je alle aanpassingen meteen uittesten. De theming en modules inladen kan eenvoudig met je admin toolbar.
+
+Handige links:
+
+- [Theming ](https://www.drupal.org/docs/develop/theming-drupal) stappenplan
+- [Module](https://www.drupal.org/docs/develop/creating-modules) stappenplan
