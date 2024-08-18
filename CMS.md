@@ -111,6 +111,7 @@ IT-Landscape/assets/148940260/dd9a25e6-9b9d-4199-abda-b95d70c81765)
 De .twig file waar dit element naar luistert, staat in in de regel die begint met BEGIN OUTPUT, in de comments. 
 
 Hieronder staat een afbeelding van hoe een twig file eruit kan zien.
+
 <img width="450" alt="Scherm_afbeelding 2024-05-31 om 16 02 08" src="https://github.com/user-attachments/assets/b615b7e5-6b11-4488-864e-a295a652dcea">
 
 ### Files
