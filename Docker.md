@@ -3,16 +3,41 @@
 Docker Desktop is een tool om toepassingen te maken, verpakken en implementeren door middel van containers. De desktop maakt het beheren van deze projecten in de containers zeer eenvoudig. Omdat het een platform is deze containers host, is Docker een 'platform as a service'. Deze service is gratis, maar men kan als gebruiker ook verdiepen met verschillende abonnementen. Het maakt het mogelijk om deze projecten te ontwikkelen op jouw toestel zonder zorgen te maken over nodige hardware, configuratieproblemen of compatibiliteitsproblemen. Op deze manier is de configuratie en opzet van een project vereenvoudigd en kan de developer zich meer focussen op het coderen. Docker werd in 2013 uitgebracht door Docker Inc. met Scott Johnston als CEO.  
 
 ## Containers 
-Zoals hierboven gezegd worden projecten in 'containers' opgeslagen. Hierbij worden alle instellingen, veiligheid, configuratie, software, bibliotheken, dependencies... in opgeslagen in een geïsoleerde ruimte. 
+Zoals hierboven gezegd worden projecten in 'containers' opgeslagen. Hierbij worden alle instellingen, veiligheid, configuratie, software, bibliotheken, dependencies... in opgeslagen in een geïsoleerde ruimte. De insteek van dit principe is het feit dat veel projecten niet van nul beginnen, maar wanneer je je bijdrage levert aan een project, je al een bestaand project voorgelegd krijgt met een vooraf bepaald besturingssysteem, bibliotheken, drivers, plug-ins, runtime-omgevingen. Door gebruik te maken van containers. Op deze manier worden heel wat moeilijkheden omzeild: 
+1. Installatie van infrastructuur niet meer nodig bij het overzetten van het project op een andere toestel. Omdat alles al gedefinieerd is in de container. 
+2. Risico op fouten wordt zo verkleind: je hoeft geen zorgen te maken om versies van projecten of programma's. Stel dat je een project hebt in Drupal 8. 
 ## Images
 Een read-only bestand gemaakt bij een docker file of gedowload van Docker Hub
 Het is een pakket met alle nodige code, bibliotheken... om een applicatie te doen draaien in een container. Een Docker Image is een zeer lightweight bestand met alle nodige configuratie van het project. 'Leightweight' is hier echt het sleutelwoord.
+3. Alle projecten zijn een autonoom en geïsoleerde omgevingen die gewoon opgestart dienen te worden. 
+
+Je kan het container principe vergelijken met een Virtual Machine(VM). Alleen is een container een virtualisatie van het bestuurssysteem in plaats van de hardware. Hiernaast zijn containers een abstractie van de app laag dat alle code en dependencies samenbrengt. Verschillende containers kunnen tegelijkertijd draaien in een eigen omgeving.
 
 ## Dockerfile
-een tekstbestand waarin de stappen worden beschreven die docker moet uitvoeren voor het maken van een image.
+een tekstbestand waarin de stappen worden beschreven die docker moet uitvoeren voor het maken van een image. Het wordt gezien als de blauwdruk van je en legt uit hoe je docker image (hieronder uitgelegd) eruit zal zien. Het kan een verschillende commando's bevatten voor de beschrijving van het project. 
+
+* ADD: toevoegen van een lokale of een extern bestand en directories
+* ARG: gebruik van build-time variabelen
+* CMD: beschrijving van default commands
+* COPY: kopiëren van bestanden en directories
+* ENTRYPOINT: specifiëren van default executables
+* ENV: omgevingsvariabelen bepalen
+* EXPOSE: beschrijving van de poort dat de applicatie gebruikt
+* FROM: maakt een nieuw build stage obv een basis image
+* HEALTHCHECK: checkt de health van een container bij de startup
+* LABEL: metadata toevoegen aan de image
+* MAINTAINER: de auteur van de image definiëren
+* ONBUILD: specifiëren van de instructies voor wanneer de image in gebruik is van een build
+* RUN: build commando's uitvoeren
+* SHELL: de default shell bepalen van de image
+* STOPSIGNAL: de system call van voor het verlaten van de container bepalen
+* USER: user en group ID bepalen
+* VOLUME: volumes maken
+* WORKID: directory veranderen
+
 
 ## Docker Hub
-De cloud waarin Docker-Images opgeslagen worden.
+De cloud waarin Docker-Images opgeslagen worden. Het is de grootste repository voor container images. De Docker Hub is een community voor developers om open source informatie te vinden. Hiernaast kan je hier ook admin taken uitvoeren en je docker instellingen en subscripties aanpassen en beheren. 
 
 # Commando's
 ## docker run
