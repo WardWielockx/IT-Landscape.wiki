@@ -116,19 +116,5 @@ Hieronder staat een afbeelding van hoe een twig file eruit kan zien.
 ### Files
 Vooraleer je kan beginnen met stylen heb je een aantal files nodig om je theme the configureren. 
 
-####De info.yml file
-name: cv
-type: theme 
-description: 'theme for cv'
-core_version_requirement: ^9 || ^10
-base theme: stable9
-package: custom
-
-regions:
-	header: header
-	content: Main content
-	footer: Footer
-	
-libraries:
-	- cv/global-styling
-
+De info.yml file
+![Schermafbeelding 2024-08-18 212516](https://github.com/user-attachments/assets/1aa452be-a6a1-4d06-92eb-f9ce458dfee5)
